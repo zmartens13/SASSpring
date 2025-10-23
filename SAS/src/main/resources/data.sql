@@ -1,0 +1,15 @@
+insert into user_details(name) values('Nash')
+insert into user_details(name) values('Paige')
+insert into user_details(name) values('Cara')
+insert into user_details(name) values('Brian')
+insert into user_details(name) values('Lori')
+
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'The Final Empire')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'The Well of Ascension')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'The Hero of Ages')
+
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'The Way of Kings')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'Words of Radiance')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'Oathbringer')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'Rhythm of War')
+insert into book(is_Available, author, title) values (true, 'Brandon Sanderson', 'Wind and Truth')
